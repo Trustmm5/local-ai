@@ -1,8 +1,10 @@
 🎙️ LocalAI Check
 A fully offline, voice-controlled AI agent for Mac.
 🔒 No cloud. No API keys. Your voice never leaves your computer.
+
 ✨ What is this?
 LocalAI Check is a personal AI assistant that runs entirely on your own machine. You talk to it, it understands you with a local speech model, thinks with a local language model, and answers back in a spoken voice.
+
 🚀 Features
 • 🎤 Voice input using Whisper (faster-whisper), fully offline
 • 🧠 Local brain using a Qwen 2.5 3B model through llama.cpp
@@ -10,6 +12,7 @@ LocalAI Check is a personal AI assistant that runs entirely on your own machine.
 • 🪄 Wake word so it only responds when you call it
 • 📂 Opens apps by voice, like WhatsApp, Safari and Notes
 • 🔒 Private by design, with no internet needed after setup
+
 🗂️ Project files
 File	What it does
 brain.py	Text-only chat with the local language model
